@@ -62,7 +62,8 @@ class SalatFastWidget : GlanceAppWidget() {
     @Composable
     private fun WidgetContent(nextName: String, nextTime: String, nextCountdown: String, fasting: Boolean, suhoorRemaining: String?, iftarTime: String) {
         Column(
-            modifier = GlanceModifier.fillMaxSize().padding(12).clickable(actionStartActivity<MainActivity>()),
+           modifier = GlanceModifier.fillMaxSize().padding(12).clickable(actionStartActivity<MainActivity>()),
+)
             verticalAlignment = Alignment.CenterVertically
         ) {
             Row(verticalAlignment = Alignment.CenterVertically) {
